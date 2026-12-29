@@ -104,3 +104,14 @@ section+section{margin-top:34px}.row{gap:6px}.row button{font-size:10px}h2{font-
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 [hidden]{display:none!important}
+.intro p{max-width:min(94%,510px)}
+.hero h1{font-size:clamp(40px,4.55vw,67px)}
+.art img{display:block;object-fit:contain}
+.market{display:flex;justify-content:center;gap:3%;background:linear-gradient(145deg,#11234f,#101725)}
+.market img{width:26%;border-radius:6px;transform:translateY(15%)}
+.market img:nth-child(2){transform:translateY(7%)}
+.chat{background:linear-gradient(145deg,#163c3e,#08181e)}
+.chat img{width:72%}
+.project code{color:var(--mint);min-height:3.4em}
+dialog a{color:var(--mint)}
+@media(max-width:720px){.hero h1{font-size:8.7vw}.art{max-height:280px}.project code{min-height:0}}
